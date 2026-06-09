@@ -5,6 +5,12 @@ app_description = "app"
 app_email = "renad@mail.com"
 app_license = "mit"
 
+fixtures = [
+    {
+        "dt": "DocType",
+        "filters": [["module", "=", "lms"]]
+    }
+]
 # Apps
 # ------------------
 
