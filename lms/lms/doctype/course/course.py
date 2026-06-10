@@ -25,3 +25,15 @@ class Course(Document):
         for lesson in self.lessons:
             if not lesson.duration:
                 lesson.duration = default_duration
+
+@frappe.whitelist()
+def enroll_student(course, student):
+    enrollment = frappe.get_doc({
+        "doctype": "Student Enrollment",
+        "course": course,
+        "student": student
+    })
+
+    enrollment.insert()
+
+    return True
