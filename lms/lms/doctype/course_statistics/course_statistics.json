@@ -1,0 +1,87 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "creation": "2026-06-10 21:55:17.229879",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "course",
+  "max_student",
+  "enrolled_students",
+  "remaining_seats",
+  "number_of_lessons",
+  "duration"
+ ],
+ "fields": [
+  {
+   "fieldname": "course",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Course",
+   "options": "Course",
+   "reqd": 1
+  },
+  {
+   "fieldname": "enrolled_students",
+   "fieldtype": "Int",
+   "is_virtual": 1,
+   "label": "Enrolled Students",
+   "read_only": 1
+  },
+  {
+   "fieldname": "remaining_seats",
+   "fieldtype": "Int",
+   "is_virtual": 1,
+   "label": "Remaining Seats",
+   "read_only": 1
+  },
+  {
+   "fieldname": "number_of_lessons",
+   "fieldtype": "Int",
+   "is_virtual": 1,
+   "label": "Number Of Lessons",
+   "read_only": 1
+  },
+  {
+   "fieldname": "duration",
+   "fieldtype": "Int",
+   "is_virtual": 1,
+   "label": "Duration",
+   "read_only": 1
+  },
+  {
+   "fieldname": "max_student",
+   "fieldtype": "Int",
+   "is_virtual": 1,
+   "label": "Maximum Students",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-06-10 22:13:19.591365",
+ "modified_by": "Administrator",
+ "module": "lms",
+ "name": "Course Statistics",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
