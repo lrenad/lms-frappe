@@ -17,9 +17,10 @@
   {
    "fieldname": "course",
    "fieldtype": "Link",
+   "in_list_view": 1,
    "label": "Course",
    "options": "Course",
-   "read_only": 1
+   "reqd": 1
   },
   {
    "fieldname": "enrolled_students",
@@ -61,7 +62,7 @@
  "index_web_pages_for_search": 1,
  "issingle": 1,
  "links": [],
- "modified": "2026-06-10 22:00:47.393241",
+ "modified": "2026-06-10 22:13:19.591365",
  "modified_by": "Administrator",
  "module": "lms",
  "name": "Course Statistics",
