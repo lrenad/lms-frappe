@@ -2,23 +2,29 @@
  "actions": [],
  "allow_bulk_edit": 1,
  "allow_rename": 1,
- "creation": "2026-06-09 19:21:46.762326",
+ "creation": "2026-06-10 10:17:42.789034",
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
-  "category_name"
+  "category_name",
+  "test"
  ],
  "fields": [
   {
    "fieldname": "category_name",
    "fieldtype": "Data",
    "label": "Course Category"
+  },
+  {
+   "fieldname": "test",
+   "fieldtype": "Data",
+   "label": "Test"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-06-09 19:26:20.541400",
+ "modified": "2026-06-10 10:45:19.348819",
  "modified_by": "Administrator",
  "module": "lms",
  "name": "Course Category",
