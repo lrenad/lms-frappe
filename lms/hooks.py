@@ -15,6 +15,11 @@ fixtures = [
 permission_query_conditions = {
     "Course": "lms.permissions.course_permission_query"
 }
+
+permission_query_conditions = {
+    "Invitation Code":
+        "lms_invitation.permissions.invitation_code_permission_query"
+}
 # Apps
 # ------------------
 
