@@ -2,7 +2,7 @@
  "actions": [],
  "allow_bulk_edit": 1,
  "allow_rename": 1,
- "creation": "2026-06-09 20:04:27.934338",
+ "creation": "2026-06-16 15:16:21.628658",
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
@@ -26,7 +26,7 @@
  "index_web_pages_for_search": 1,
  "issingle": 1,
  "links": [],
- "modified": "2026-06-09 20:06:04.101253",
+ "modified": "2026-06-16 15:32:17.628342",
  "modified_by": "Administrator",
  "module": "lms",
  "name": "LMS Settings",
@@ -39,6 +39,16 @@
    "print": 1,
    "read": 1,
    "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "LMS Administrator",
    "share": 1,
    "write": 1
   }

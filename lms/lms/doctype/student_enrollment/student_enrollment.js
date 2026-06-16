@@ -1,43 +1,23 @@
-// Copyright (c) 2026, renad and contributors
-// For license information, please see license.txt
-
-// frappe.ui.form.on("Student Enrollment", {
-// 	refresh(frm) {
-
-// 	},
-// });
-
 frappe.ui.form.on("Student Enrollment", {
+
+	setup(frm) {
+		frm.set_query("invitation_code", function () {
+			return {
+				filters: {
+					course: frm.doc.course,
+					status: "Available"
+				}
+			};
+		});
+	},
 
 	course(frm) {
 
+		frm.set_value("invitation_code", null);
+
 		if (!frm.doc.course) return;
 
-		frappe.call({
-			method: "lms.lms.doctype.course_statistics.course_statistics.get_course_statistics",
-			args: {
-				course: frm.doc.course
-			},
-			callback(r) {
-
-				let data = r.message;
-
-				frm.set_value(
-					"remaining_seats",
-					data.remaining_seats
-				);
-
-				frm.set_intro(
-					__("Maximum Students: {0}<br>Enrolled: {1}<br>Remaining Seats: {2}",
-					[
-						data.maximum_students,
-						data.enrolled_students,
-						data.remaining_seats
-					]),
-					"blue"
-				);
-			}
-		});
+		// existing code...
 	},
 
 	before_save(frm) {
