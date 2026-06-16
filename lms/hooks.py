@@ -11,6 +11,10 @@ fixtures = [
         "filters": [["module", "=", "lms"]]
     }
 ]
+
+permission_query_conditions = {
+    "Course": "lms.permissions.course_permission_query"
+}
 # Apps
 # ------------------
 

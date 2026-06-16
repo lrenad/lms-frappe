@@ -3,7 +3,7 @@
  "allow_bulk_edit": 1,
  "allow_rename": 1,
  "autoname": "field:course_title",
- "creation": "2026-06-10 10:48:27.049325",
+ "creation": "2026-06-16 19:30:13.642480",
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
@@ -16,9 +16,7 @@
   "column_break_column",
   "published_date",
   "lessons_section",
-  "lessons",
-  "column_break_onom",
-  "max_student"
+  "lessons"
  ],
  "fields": [
   {
@@ -69,24 +67,15 @@
   },
   {
    "fieldname": "lessons",
-   "fieldtype": "Table",
+   "fieldtype": "Link",
    "label": "Lessons",
    "options": "Course Lesson"
-  },
-  {
-   "fieldname": "max_student",
-   "fieldtype": "Int",
-   "label": "Max Student"
-  },
-  {
-   "fieldname": "column_break_onom",
-   "fieldtype": "Column Break"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-06-10 10:51:40.004064",
+ "modified": "2026-06-16 19:32:58.094458",
  "modified_by": "Administrator",
  "module": "lms",
  "name": "Course",
